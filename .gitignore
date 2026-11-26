@@ -1,0 +1,6 @@
+dados/
+_meta/
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.zip

@@ -1,0 +1,9 @@
+pandas==2.2.3
+numpy==2.4.6
+scikit-learn==1.6.1
+xgboost==2.1.4
+lightgbm==4.6.0
+shap==0.47.2
+matplotlib==3.9.2
+kaggle>=2.0
+jupyter
